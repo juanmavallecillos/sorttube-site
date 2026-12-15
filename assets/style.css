@@ -698,24 +698,6 @@ h2 {
   box-shadow: 0 0 0 1px var(--accent), var(--shadow);
 }
 
-/* Diagonal ribbon across the top right corner. */
-.plan .ribbon {
-  position: absolute;
-  top: 26px;
-  right: -46px;
-  width: 180px;
-  padding: 6px 0;
-  background: var(--accent);
-  color: var(--accent-fg);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.4px;
-  text-align: center;
-  text-transform: uppercase;
-  transform: rotate(45deg);
-}
-
 .plan.pro h3 {
   padding-right: 64px;
 }
@@ -1116,6 +1098,53 @@ footer .fine {
 .plan.lifetime .tag {
   background: var(--brand-2);
   color: #1a1400;
+}
+
+/* Diagonal ribbon in the top right corner (the launch offer), in the colour
+   of the card's outline. The card keeps overflow: visible for its tag, so
+   the ribbon clips itself to the corner's outer edge (border and the 1px
+   ring of the box-shadow), and its ends merge into the outline. */
+.plan .ribbon {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 114px;
+  height: 114px;
+  overflow: hidden;
+  border-top-right-radius: 22px;
+  pointer-events: none;
+}
+
+.plan .ribbon span {
+  position: absolute;
+  top: 24px;
+  right: -42px;
+  width: 164px;
+  padding: 5px 0 6px;
+  rotate: 45deg;
+  background: var(--brand-2);
+  color: #1a1400;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* With a ribbon in the corner, the card's tag moves to the left. */
+.plan.has-ribbon .tag {
+  left: 28px;
+  translate: 0 -50%;
+}
+
+.plan .ribbon small {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  opacity: 0.92;
 }
 
 .plan.lifetime .btn.ghost {
