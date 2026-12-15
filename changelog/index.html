@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SortTube · Changelog</title>
+    <meta name="description" content="What's new in each version of SortTube." />
+    <link rel="icon" href="../assets/icon-32.png" />
+    <link rel="stylesheet" href="../assets/style.css" />
+    <style>
+      .log { max-width: 760px; margin: 0 auto; padding: 48px 16px 72px; }
+      .log h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.15; margin: 0 0 8px; }
+      .log .lead { color: var(--muted); margin: 0 0 36px; font-size: 17px; }
+      .release { position: relative; padding: 0 0 32px 28px; border-left: 2px solid var(--line); }
+      .release:last-of-type { padding-bottom: 8px; }
+      .release::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px;
+        border-radius: 50%; background: var(--accent); }
+      .release h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 14px; font-size: 24px; }
+      .release time, .release .soon { color: var(--muted); font-size: 15px; font-weight: 500; }
+      .release .soon { padding: 2px 10px; border-radius: 999px; background: var(--panel-2); }
+      .release h3 { margin: 18px 0 8px; font-size: 13px; letter-spacing: 0.6px; text-transform: uppercase; color: var(--muted); }
+      .release h3:first-of-type { margin-top: 0; }
+      .release ul { margin: 0; padding-left: 20px; }
+      .release li { margin-bottom: 8px; line-height: 1.5; }
+      .release .pro { display: inline-block; margin-right: 6px; padding: 0 6px; border-radius: 4px; background: var(--accent);
+        color: var(--accent-fg); font-size: 11px; font-weight: 700; line-height: 18px; letter-spacing: 0.4px; vertical-align: 1px; }
+      .log .back { margin-top: 24px; }
+      .langs-mini { display: flex; gap: 8px; margin-left: auto; }
+      .langs-mini a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+      .langs-mini a[aria-current] { color: var(--fg); }
+      article[hidden] { display: none; }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="../"><img src="../assets/icon-128.png" alt="" width="30" height="30" /> SortTube</a>
+        <div class="langs-mini"><a href="#en" data-l="en">EN</a><a href="#es" data-l="es">ES</a></div>
+      </div>
+    </header>
+    <main class="log">
+      <article lang="en">
+        <h1>Changelog</h1>
+        <p class="lead">What's new in each version of SortTube.</p>
+        <section class="release" id="v1.1.0">
+          <h2>1.1.0 <time datetime="2026-12-15">15 December 2026</time></h2>
+          <h3>New</h3>
+          <ul><li><span class="pro">PRO</span>Block channels: their videos, Shorts and comments disappear from the home page, search, recommendations and your group feeds, and their Shorts are skipped in the Shorts player. Block from the SortTube button on a channel or video, and manage the list in the settings.</li><li>Pro plans: monthly (1,99 €), yearly (19,90 €, two months free) or lifetime (39,80 €, pay once).</li><li>Suggest a feature, report a problem or rate SortTube straight from the Contact tab: the email opens with a ready template.</li></ul>
+          <h3>Improved</h3>
+          <ul><li><span class="pro">PRO</span>The video preview grows over the feed while it plays, in every layout, and the title stays readable. Choose how much in the settings, or turn it off.</li><li>New icon: coloured folders, one per group.</li><li>In the SortTube menu on channels, only the groups scroll, so Block and New group are always in view, and scrolling no longer closes the menu.</li><li>Dropdowns, checkboxes and scrollbars now follow YouTube's dark theme.</li><li>When Chrome updates SortTube with YouTube open, a notice offers to reload the page (from the next update on).</li></ul>
+          <h3>Changed</h3>
+          <ul><li><span class="pro">PRO</span>Subscribing and unsubscribing from the organizer, one by one or many at once, is now part of Pro. Pro bought as a one-time payment keeps working forever.</li></ul>
+        </section>
+        <section class="release" id="v1.0.0">
+          <h2>1.0.0 <time datetime="2026-11-18">18 November 2026</time></h2>
+          <h3>New</h3>
+          <ul><li>First version on the Chrome Web Store.</li><li>Groups of channels in YouTube's sidebar, with subgroups (Pro), colours, emojis and styles (Pro).</li><li>A feed for every group: grid, list or compact; videos, Shorts, live streams and premieres.</li><li>The organizer: all your subscriptions in one list, with an activity light for each channel.</li><li>The SortTube button next to Subscribe, on channel pages and below any video.</li><li>Watch later, queue and progress bars in the feeds; backups; 15 languages.</li><li><span class="pro">PRO</span>Real video preview on hover, with sound, and advanced feed filters.</li></ul>
+        </section>
+        <p class="back"><a class="btn ghost" href="../">Back to the website</a></p>
+      </article>
+      <article lang="es" hidden>
+        <h1>Novedades</h1>
+        <p class="lead">Lo nuevo en cada versión de SortTube.</p>
+        <section class="release" id="v1.1.0">
+          <h2>1.1.0 <time datetime="2026-12-15">15 de diciembre de 2026</time></h2>
+          <h3>Nuevo</h3>
+          <ul><li><span class="pro">PRO</span>Bloquear canales: sus vídeos, Shorts y comentarios desaparecen del inicio, la búsqueda, las recomendaciones y los feeds de tus grupos, y sus Shorts se saltan en el reproductor de Shorts. Se bloquea desde el botón SortTube de un canal o de un vídeo, y la lista se gestiona en los ajustes.</li><li>Planes de Pro: mensual (1,99 €), anual (19,90 €, dos meses gratis) o permanente (39,80 €, pago único).</li><li>Sugiere una función, reporta un problema o valora SortTube desde la pestaña Contacto: el correo se abre con una plantilla lista.</li></ul>
+          <h3>Mejorado</h3>
+          <ul><li><span class="pro">PRO</span>La vista previa del vídeo crece sobre el feed mientras se reproduce, en todas las vistas, y el título sigue legible. En los ajustes eliges cuánto, o lo desactivas.</li><li>Icono nuevo: carpetas de colores, una por grupo.</li><li>En el menú de SortTube de los canales solo se desplazan los grupos, así que Bloquear y Nuevo grupo siempre están a la vista, y el scroll ya no cierra el menú.</li><li>Las listas desplegables, las casillas y las barras de scroll siguen ahora el tema oscuro de YouTube.</li><li>Cuando Chrome actualice SortTube con YouTube abierto, un aviso te propondrá recargar la página (a partir de la próxima actualización).</li></ul>
+          <h3>Cambios</h3>
+          <ul><li><span class="pro">PRO</span>Suscribirse y desuscribirse desde el organizador, de uno en uno o varios a la vez, pasa a ser parte de Pro. Pro comprado con pago único sigue funcionando para siempre.</li></ul>
+        </section>
+        <section class="release" id="v1.0.0">
+          <h2>1.0.0 <time datetime="2026-11-18">18 de noviembre de 2026</time></h2>
+          <h3>Nuevo</h3>
+          <ul><li>Primera versión en la Chrome Web Store.</li><li>Grupos de canales en la barra lateral de YouTube, con subgrupos (Pro) y colores, emojis y estilos (Pro).</li><li>Un feed para cada grupo: cuadrícula, lista o compacto; vídeos, Shorts, directos y estrenos.</li><li>El organizador: todas tus suscripciones en una lista, con un semáforo de actividad para cada canal.</li><li>El botón SortTube junto a «Suscribirse», en la página del canal y debajo de cualquier vídeo.</li><li>Ver más tarde, cola y barras de progreso en los feeds; copias de seguridad; 15 idiomas.</li><li><span class="pro">PRO</span>Vista previa con el vídeo real al pasar el ratón, con sonido, y filtros avanzados del feed.</li></ul>
+        </section>
+        <p class="back"><a class="btn ghost" href="../es/">Volver a la web</a></p>
+      </article>
+    </main>
+    <script>
+      (function () {
+        var pick = function () {
+          var hash = location.hash.slice(1), saved = null;
+          try { saved = localStorage.getItem("sorttube-site-lang"); } catch (e) {}
+          var lang = hash === "es" || hash === "en" ? hash : saved || (/^es\b/i.test(navigator.language || "") ? "es" : "en");
+          document.querySelectorAll("article").forEach(function (a) { a.hidden = a.lang !== lang; });
+          document.querySelectorAll(".langs-mini a").forEach(function (a) {
+            if (a.dataset.l === lang) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+          });
+          document.documentElement.lang = lang;
+          document.title = lang === "es" ? "SortTube · Novedades" : "SortTube · Changelog";
+          if (hash === "es" || hash === "en") { try { localStorage.setItem("sorttube-site-lang", hash); } catch (e) {} }
+        };
+        window.addEventListener("hashchange", pick);
+        pick();
+      })();
+    </script>
+  </body>
+</html>

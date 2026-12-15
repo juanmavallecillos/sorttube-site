@@ -668,9 +668,9 @@ h2 {
 
 .plans {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
-  max-width: 800px;
+  max-width: 1180px;
   margin: 0 auto;
 }
 
@@ -984,6 +984,7 @@ footer .fine {
   .plans {
     grid-template-columns: minmax(0, 1fr);
     max-width: 480px;
+    gap: 28px;
   }
 
   .bento .pro {
@@ -1076,4 +1077,198 @@ footer .fine {
 .anywhere .ph {
   height: 100%;
   aspect-ratio: auto;
+}
+
+
+/* Four cards (Free, Monthly, Yearly, Lifetime): a tag sits on the top
+   border of the yearly and lifetime ones; lifetime has the brand yellow. */
+.plan,
+.plan.pro {
+  position: relative;
+  overflow: visible;
+}
+
+.plan .tag {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  translate: -50% -50%;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.plan.pro h3 {
+  padding-right: 0;
+}
+
+.plan.lifetime {
+  border-color: var(--brand-2);
+  box-shadow: 0 0 0 1px var(--brand-2);
+}
+
+.plan.lifetime .tag {
+  background: var(--brand-2);
+  color: #1a1400;
+}
+
+.plan.lifetime .btn.ghost {
+  border-color: var(--brand-2);
+}
+
+.plan .note s {
+  margin-right: 6px;
+}
+
+.plan .note .save {
+  color: var(--brand-3);
+}
+
+.plan .plus {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (hover: hover) {
+  .plan.lifetime:hover {
+    border-color: var(--brand-2);
+    box-shadow: 0 0 0 1px var(--brand-2), var(--shadow);
+  }
+}
+
+/* What Pro adds, once for the three paid plans, in two columns. */
+.pro-includes {
+  max-width: 880px;
+  margin: 36px auto 0;
+  padding: 24px 32px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--panel);
+  text-align: left;
+}
+
+.pro-includes h3 {
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+.pro-includes ul {
+  columns: 2;
+  column-gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pro-includes li {
+  position: relative;
+  margin-bottom: 9px;
+  padding-left: 26px;
+  break-inside: avoid;
+  font-size: 15px;
+}
+
+.pro-includes li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--brand-3);
+  font-weight: 700;
+}
+
+/* Between phones and wide screens: two cards per row. */
+@media (max-width: 1100px) and (min-width: 921px) {
+  .plans {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 800px;
+    row-gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .pro-includes {
+    padding: 20px;
+  }
+
+  .pro-includes ul {
+    columns: 1;
+  }
+}
+
+/* Four cards side by side are narrower: a bit less padding and a smaller
+   price, so "39,80 € pago único" fits on one line. */
+@media (min-width: 1101px) {
+  .plans .plan {
+    padding: 28px 24px;
+  }
+
+  .plans .plan .price {
+    font-size: 34px;
+  }
+
+  .plans .plan .price small {
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
+  .plans .plan .btn {
+    padding: 12px 16px;
+  }
+}
+
+/* Compact pricing: the yearly card is no bigger than the others (its border
+   and tag already mark it), and less space between lines and blocks. */
+.plan.pro,
+.plan.pro:hover {
+  scale: 1;
+}
+
+@media (hover: hover) {
+  .plan.pro:hover {
+    scale: 1.03;
+  }
+}
+
+.plans .plan .price {
+  margin-top: 6px;
+}
+
+.plans .plan .note {
+  margin-bottom: 14px;
+}
+
+.plans .plan h3 {
+  font-size: 20px;
+}
+
+.plans .plan ul {
+  margin-bottom: 18px;
+}
+
+.plans .plan li {
+  margin-bottom: 5px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.plans .plan .plus {
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+@media (min-width: 1101px) {
+  .plans .plan {
+    padding: 22px 22px 20px;
+  }
+
+  .plans .plan .btn {
+    padding: 10px 16px;
+  }
 }
